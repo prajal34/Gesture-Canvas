@@ -1,0 +1,10 @@
+{
+  "name": "Gesture Canvas UI",
+  "description": "A Claude.ai style real-time gesture tracking desktop prototype.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
